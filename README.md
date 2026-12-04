@@ -14,14 +14,14 @@ x install php-src
 
 ## Code insight
 
-Total: **1,894,734** lines of code across **3018** files in the top 5 languages.
+Total: **1,894,305** lines of code across **3018** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,149,835 | 80,816 | 121,152 | 1099 |
-| CHeader | 596,451 | 36,510 | 48,042 | 1139 |
-| Php | 29,229 | 25,823 | 9,031 | 195 |
-| Bitbake | 25,108 | 151 | 3,028 | 577 |
+| C | 1,149,433 | 80,797 | 121,140 | 1099 |
+| CHeader | 596,364 | 36,506 | 48,034 | 1139 |
+| Php | 29,231 | 25,823 | 9,033 | 195 |
+| Bitbake | 25,135 | 151 | 3,028 | 577 |
 | Ini | 21,615 | 315 | 6,043 | 8 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **1,894,734** lines of code across **3018** files in the top 5 languages.
 ## Release
 
 - **Latest**: `php-8.4.28` (2026-11-21)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 41,891 · **Forks**: 8,548 · **Open issues**: 5,974 · **Contributors**: 1,149
+- **Stars**: 41,890 · **Forks**: 8,548 · **Open issues**: 5,979 · **Contributors**: 1,150
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 6217 · **Open PRs**: 1405 · **Closed issues**: 4881 · **Open issues**: 1093 · **Commits**: 151530
+- **Releases**: 75 · **Merged PRs**: 6223 · **Open PRs**: 1401 · **Closed issues**: 4886 · **Open issues**: 1093 · **Commits**: 151570
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 5 | 113 | 300 | 95 | 140 | 1164 |
-| last60d | 2026-10-04 | 9 | 278 | 492 | 254 | 230 | 2356 |
-| 90d | 2026-09-04 | 13 | 476 | 593 | 322 | 257 | 3192 |
-| last180d | 2026-06-06 | 23 | 1048 | 754 | 515 | 313 | 4977 |
-| 360d | 2025-12-08 | 43 | 1550 | 890 | 860 | 393 | 6975 |
-| last720d | 2024-12-13 | 75 | 2667 | 1113 | 1842 | 607 | 11859 |
+| 30d | 2026-11-04 | 5 | 115 | 293 | 98 | 140 | 1205 |
+| last60d | 2026-10-05 | 9 | 273 | 485 | 255 | 230 | 2397 |
+| 90d | 2026-09-05 | 13 | 480 | 586 | 325 | 258 | 3233 |
+| last180d | 2026-06-07 | 23 | 1052 | 750 | 518 | 314 | 5018 |
+| 360d | 2025-12-09 | 43 | 1556 | 884 | 862 | 393 | 7016 |
+| last720d | 2024-12-14 | 75 | 2673 | 1108 | 1843 | 605 | 11897 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for php-src lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:07:30Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:36:38Z._
