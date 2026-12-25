@@ -1,0 +1,294 @@
+about:
+  description: "The PHP Interpreter"
+  license: BSD-3-Clause
+  homepage: https://www.php.net
+  head: 4a61f3a
+  archived: false
+  latestVersion: "php-8.5.14"
+  latestRelease: "php-8.5.14"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T07:15:49Z
+timeline:
+  created: 2011-06-16
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 42058
+  watcher: 1411
+  fork: 8580
+  release: 80
+  contributor: 1165
+  pullRequest: 19949
+  issue: 6122
+language:
+  C: 82675854
+  PHP: 34605807
+  C++: 1137264
+  Shell: 452374
+  M4: 415740
+  Lua: 273280
+  Assembly: 241329
+  JavaScript: 210304
+  Lex: 101577
+  Yacc: 96369
+  Python: 35048
+  Makefile: 34061
+  Roff: 30901
+  GAP: 23866
+  GDB: 13799
+  XSLT: 7963
+  Awk: 2920
+  Batchfile: 2225
+  DTrace: 2105
+  HTML: 1894
+totalBytes: 120364680
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 5
+    mergedPR: 94
+    openPR: 224
+    closedIssue: 95
+    openIssue: 128
+    commit: 1062
+  last60d:
+    since: 2026-10-26
+    release: 10
+    mergedPR: 229
+    openPR: 429
+    closedIssue: 213
+    openIssue: 238
+    commit: 2336
+  last90d:
+    since: 2026-09-26
+    release: 14
+    mergedPR: 426
+    openPR: 581
+    closedIssue: 351
+    openIssue: 312
+    commit: 3440
+  last180d:
+    since: 2026-06-28
+    release: 28
+    mergedPR: 1051
+    openPR: 761
+    closedIssue: 554
+    openIssue: 374
+    commit: 5353
+  last360d:
+    since: 2025-12-30
+    release: 43
+    mergedPR: 1596
+    openPR: 902
+    closedIssue: 910
+    openIssue: 452
+    commit: 7443
+  last720d:
+    since: 2025-01-04
+    release: 77
+    mergedPR: 2703
+    openPR: 1121
+    closedIssue: 1861
+    openIssue: 660
+    commit: 12328
+total:
+  release: 80
+  mergedPR: 6307
+  openPR: 1409
+  closedIssue: 4969
+  openIssue: 1153
+  commit: 152245
+---
+path: /home/runner/.x-repo/github.com/php/php-src
+collectedAt: 2026-12-25T07:18:18Z
+loc:
+  C:
+    code: 1154472
+    comments: 80999
+    blanks: 122182
+    files: 1101
+  CHeader:
+    code: 598054
+    comments: 37723
+    blanks: 48258
+    files: 1145
+  Php:
+    code: 29257
+    comments: 25857
+    blanks: 9054
+    files: 195
+  Bitbake:
+    code: 26511
+    comments: 151
+    blanks: 3202
+    files: 587
+  Ini:
+    code: 21615
+    comments: 315
+    blanks: 6043
+    files: 8
+  M4:
+    code: 15873
+    comments: 3297
+    blanks: 2133
+    files: 92
+  Cpp:
+    code: 15338
+    comments: 2679
+    blanks: 3576
+    files: 74
+  Sh:
+    code: 10710
+    comments: 2364
+    blanks: 1555
+    files: 21
+  Lua:
+    code: 7252
+    comments: 946
+    blanks: 788
+    files: 8
+  ReStructuredText:
+    code: 4188
+    comments: 0
+    blanks: 1413
+    files: 15
+  Autoconf:
+    code: 3254
+    comments: 255
+    blanks: 357
+    files: 24
+  JavaScript:
+    code: 3171
+    comments: 316
+    blanks: 664
+    files: 3
+  ModuleDef:
+    code: 3043
+    comments: 6
+    blanks: 1
+    files: 7
+  Happy:
+    code: 2640
+    comments: 0
+    blanks: 369
+    files: 4
+  AssemblyGAS:
+    code: 2608
+    comments: 2266
+    blanks: 587
+    files: 44
+  OCaml:
+    code: 1522
+    comments: 5268
+    blanks: 185
+    files: 10
+  Python:
+    code: 861
+    comments: 20
+    blanks: 195
+    files: 2
+  ForgeConfig:
+    code: 499
+    comments: 2
+    blanks: 7
+    files: 4
+  Xml:
+    code: 476
+    comments: 10
+    blanks: 21
+    files: 47
+  Assembly:
+    code: 326
+    comments: 479
+    blanks: 102
+    files: 7
+  Glsl:
+    code: 271
+    comments: 51
+    blanks: 58
+    files: 19
+  Makefile:
+    code: 207
+    comments: 15
+    blanks: 45
+    files: 1
+  XSL:
+    code: 173
+    comments: 17
+    blanks: 15
+    files: 14
+  AWK:
+    code: 148
+    comments: 10
+    blanks: 16
+    files: 4
+  Json:
+    code: 133
+    comments: 0
+    blanks: 6
+    files: 56
+  D:
+    code: 128
+    comments: 19
+    blanks: 9
+    files: 2
+  Html:
+    code: 109
+    comments: 4
+    blanks: 0
+    files: 24
+  Batch:
+    code: 71
+    comments: 0
+    blanks: 15
+    files: 6
+  Bash:
+    code: 43
+    comments: 2
+    blanks: 9
+    files: 1
+  Svg:
+    code: 43
+    comments: 0
+    blanks: 2
+    files: 3
+  Yaml:
+    code: 11
+    comments: 0
+    blanks: 0
+    files: 1
+  ReScript:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 6
+  Css:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  GdScript:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3069
+    blanks: 1155
+    files: 33
+  Text:
+    code: 0
+    comments: 341472
+    blanks: 61
+    files: 102
+total:
+  code: 1903810
+  comments: 507734
+  blanks: 202182
+  files: 3672
+---
+
+---
