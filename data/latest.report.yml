@@ -2,12 +2,12 @@ about:
   description: "The PHP Interpreter"
   license: BSD-3-Clause
   homepage: https://www.php.net
-  head: 690a865
+  head: a0c7495
   archived: false
   latestVersion: "php-8.5.14"
   latestRelease: "php-8.5.14"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:41:15Z
+  collectedAt: 2027-01-02T07:03:51Z
 timeline:
   created: 2011-06-16
   lastCommit: 2027-01-01
@@ -15,16 +15,16 @@ timeline:
   lastRelease: 2026-12-17
   lastPrerelease: 
 popularity:
-  star: 42062
+  star: 42065
   watcher: 1412
-  fork: 8596
+  fork: 8597
   release: 80
   contributor: 1173
-  pullRequest: 20041
-  issue: 6167
+  pullRequest: 20053
+  issue: 6169
 language:
-  C: 83551121
-  PHP: 34697145
+  C: 83551016
+  PHP: 34698238
   C++: 1145654
   Shell: 452374
   M4: 415765
@@ -43,69 +43,69 @@ language:
   Batchfile: 2225
   DTrace: 2105
   HTML: 1894
-totalBytes: 121339700
+totalBytes: 121340688
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
-    mergedPR: 70
-    openPR: 189
-    closedIssue: 81
-    openIssue: 113
-    commit: 825
+    mergedPR: 69
+    openPR: 197
+    closedIssue: 78
+    openIssue: 114
+    commit: 832
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
-    mergedPR: 214
-    openPR: 412
-    closedIssue: 194
-    openIssue: 237
-    commit: 2121
+    mergedPR: 212
+    openPR: 419
+    closedIssue: 193
+    openIssue: 238
+    commit: 2128
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 14
-    mergedPR: 385
-    openPR: 575
-    closedIssue: 357
-    openIssue: 327
-    commit: 3357
+    mergedPR: 383
+    openPR: 581
+    closedIssue: 355
+    openIssue: 325
+    commit: 3364
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 24
-    mergedPR: 1038
-    openPR: 773
-    closedIssue: 558
-    openIssue: 386
-    commit: 5391
+    mergedPR: 1035
+    openPR: 781
+    closedIssue: 555
+    openIssue: 387
+    commit: 5398
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 43
-    mergedPR: 1610
-    openPR: 924
-    closedIssue: 917
+    mergedPR: 1609
+    openPR: 931
+    closedIssue: 914
     openIssue: 469
-    commit: 7590
+    commit: 7597
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 77
-    mergedPR: 2703
-    openPR: 1141
-    closedIssue: 1854
-    openIssue: 678
-    commit: 12407
+    mergedPR: 2697
+    openPR: 1148
+    closedIssue: 1852
+    openIssue: 680
+    commit: 12413
 total:
   release: 80
-  mergedPR: 6329
-  openPR: 1433
+  mergedPR: 6330
+  openPR: 1440
   closedIssue: 4996
-  openIssue: 1171
-  commit: 152428
+  openIssue: 1173
+  commit: 152435
 ---
 path: /home/runner/.x-repo/github.com/php/php-src
-collectedAt: 2027-01-01T07:44:04Z
+collectedAt: 2027-01-02T07:07:24Z
 loc:
   C:
-    code: 1159901
+    code: 1159896
     comments: 81029
     blanks: 123530
     files: 1101
@@ -285,7 +285,7 @@ loc:
     blanks: 61
     files: 102
 total:
-  code: 1927670
+  code: 1927665
   comments: 508026
   blanks: 203716
   files: 3675
